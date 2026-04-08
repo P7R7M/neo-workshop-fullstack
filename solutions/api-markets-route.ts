@@ -21,13 +21,7 @@ export async function GET() {
           args: [0n],
         });
 
-        const [question, yesPool, noPool, resolved, outcome] = data as [
-          string,
-          bigint,
-          bigint,
-          boolean,
-          boolean,
-        ];
+        const [question, yesPool, noPool, resolved, outcome] = data;
 
         return {
           owner: pod.owner,

@@ -39,7 +39,15 @@ describe('PredictionMarketABI', () => {
     expect(markets).toBeDefined();
     if (markets && 'outputs' in markets) {
       const outputNames = markets.outputs!.map((o) => o.name);
-      expect(outputNames).toEqual(['question', 'yesPool', 'noPool', 'resolved', 'outcome']);
+      expect(outputNames).toEqual([
+        'question',
+        'yesPool',
+        'noPool',
+        'resolved',
+        'outcome',
+        'minBet',
+        'votingEndsAt',
+      ]);
     }
   });
 });

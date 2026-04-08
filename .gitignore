@@ -2,3 +2,4 @@
 !.env.local.example
 node_modules
 .next
+tsconfig.tsbuildinfo

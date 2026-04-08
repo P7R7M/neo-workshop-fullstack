@@ -138,6 +138,8 @@ export const PredictionMarketABI = [
       { internalType: "uint256", name: "noPool", type: "uint256" },
       { internalType: "bool", name: "resolved", type: "bool" },
       { internalType: "bool", name: "outcome", type: "bool" },
+      { internalType: "uint256", name: "minBet", type: "uint256" },
+      { internalType: "uint256", name: "votingEndsAt", type: "uint256" },
     ],
     stateMutability: "view",
     type: "function",
