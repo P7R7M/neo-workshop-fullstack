@@ -62,7 +62,7 @@ export default function App() {
       setTransactionDone(!!document.querySelector('[data-testid*="ockTransaction"]'));
     }, 500);
     return () => clearTimeout(timer);
-  }, [podConfigDone]);
+  }, [podConfigDone, account.address, account.status]);
 
   const allDone = podConfigDone && apiRouteDone && marketCardDone && transactionDone;
   const completedCount = [true, podConfigDone, apiRouteDone, marketCardDone, transactionDone].filter(Boolean).length;
